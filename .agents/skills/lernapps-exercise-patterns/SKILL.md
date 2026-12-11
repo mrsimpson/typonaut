@@ -8,7 +8,7 @@ license: MIT
 
 - Learners act on every page or screen (`learners-act`).
 - Learners derive, not only read off: show how a value comes about (tree diagram, step, model), then let them do it.
-- The content guide `.agents/skills/app-content/SKILL.md` names the app's patterns. It takes precedence.
+- [coding-agent] The content guide `.agents/skills/app-content/SKILL.md` names the app's patterns. It takes precedence.
 - Three levels. Take the next level only when the one before cannot express the competency.
 
 ## The kind of practice and the archetype
@@ -74,3 +74,15 @@ license: MIT
 - Numbers fit the story; units are named; rounding is said.
 - Wrong options and mistakes are real ones, each with a reason.
 - Every figure works at 360 px and has a text alternative (`usable-at-360px`, `accessible`).
+
+## `exercise-needs-the-page`: No exercise without the page
+
+```rule
+id: exercise-needs-the-page
+scope: tooling
+severity: warning
+```
+
+- No exercise, not even the opening one, is solved from everyday life, the title or absurd other options.
+- Wrong options are misconceptions of the grade.
+- Recommended, not a rule: half of a page's exercises apply or interpret; the app gets harder towards its end.
