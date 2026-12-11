@@ -5,7 +5,10 @@
 - Bundled; nothing from other servers before a click (`no-request-before-click`); others' images with source and
   licence (`third-party-licence`).
 - Works at 360 px: trees top to bottom; too wide → table, or split by stage.
-- Check each in its own image of `npx --no -- lernapps screenshots`, not in the page image.
+- A labelling task asks what the page taught (a part's name, what it does), never what the picture shows ("What does
+  picture A show?"). The answer is not in the picture, its caption or the task's text.
+- Check each figure in its own image, not in the page image.
+- [coding-agent] Make the images with `npx --no -- lernapps screenshots`.
 - Same conventions (colours, labels, units, orientation) across the app; write them into the guide, "Figures".
 - The same figures work in a quiz question (`material`, skill `lernapps-content-questions`): an image of `src/images/` with
   `alt`, `caption`, `source` and `licence`.
