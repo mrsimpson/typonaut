@@ -16,6 +16,7 @@ license: MIT
   options say.
 - Never guess an address. Never fill a fact from memory.
 - Link resolution is the check's job: no scraper, script or API loop over the links.
+- Solvable without the page? Rewrite it (`exercise-needs-the-page`).
 
 ## `quiz-bank-valid`: The question bank validates
 
@@ -52,7 +53,7 @@ severity: warning
 ```
 
 - Wrong options are real things of the same kind (a river for a river), with true background.
-- Options alike in length and form. No "Alle genannten", "Keine davon" or jokes. Three or four options.
+- Options alike in length and form. No "Alle genannten", "Keine davon" or jokes. Three or four options; a `generated` choice four or more.
 
 ## `quiz-feedback-explains`: Background and explanation say why
 
