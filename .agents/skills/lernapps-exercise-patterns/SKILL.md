@@ -8,7 +8,7 @@ license: MIT
 
 - Learners act on every page or screen (`learners-act`).
 - Learners derive, not only read off: show how a value comes about (tree diagram, step, model), then let them do it.
-- The content guide `.agents/skills/app-content/SKILL.md` names the app's patterns. It takes precedence.
+- [coding-agent] The content guide `.agents/skills/app-content/SKILL.md` names the app's patterns. It takes precedence.
 - Three levels. Take the next level only when the one before cannot express the competency.
 
 ## The kind of practice and the archetype
@@ -37,6 +37,7 @@ license: MIT
 | The learner can … | Pattern |
 |---|---|
 | compute, convert, estimate | a computed task with unit; typical mistakes diagnosed; numbers drawn where possible |
+| classify, distinguish | sort things into categories of one kind (`categorization`), then a borderline case |
 | assign, name, recognise | match pairs, or pick one of things of the same kind |
 | order, compare | put items in order by size, date or step |
 | judge, decide | true or false with the reason in the feedback, or pick the right statement |
@@ -48,9 +49,8 @@ license: MIT
   [biology and geography](references/biology-geography.md), [history](references/history.md),
   [computer science](references/computer-science.md), [foreign languages](references/foreign-languages.md). Another
   subject: the one closest to it.
-- Explainer: read [references/page-structures.md](references/page-structures.md) when you plan the sections of a
-  page; any archetype with figures: [references/figures.md](references/figures.md), for a story with drawn children
-  the template [references/story-characters.svg](references/story-characters.svg).
+- With figures: read [references/figures.md](references/figures.md); for a story with drawn children use the template
+  [references/story-characters.svg](references/story-characters.svg).
 - Write each pattern into "Content method": name, kind of competency, form in the archetype (what is fixed, what
   varies), one example, data file. In Code it goes into the content guide.
 
@@ -73,4 +73,19 @@ license: MIT
 - The figure shows what is given, never the answer.
 - Numbers fit the story; units are named; rounding is said.
 - Wrong options and mistakes are real ones, each with a reason.
+- Mistakes and weaknesses are spread over the names in the tasks: no gender and no name of one origin always gets
+  them.
 - Every figure works at 360 px and has a text alternative (`usable-at-360px`, `accessible`).
+
+## `exercise-needs-the-page`: No exercise without the page
+
+```rule
+id: exercise-needs-the-page
+scope: tooling
+severity: warning
+```
+
+- No exercise, not even the opening one, is solved from everyday life, the title or absurd other options.
+- Wrong options are misconceptions of the grade.
+- A trap only where the page taught its idea first.
+- Recommended, not a rule: half of a page's exercises apply or interpret; the app gets harder towards its end.

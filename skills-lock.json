@@ -29,25 +29,25 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/process/lernapps-content-growth/SKILL.md",
-      "computedHash": "b909c7fd2b08f31efb1de8d06a6638fed42c478437741d090ff4542b55d2e57f"
+      "computedHash": "e2c8bd1047c1bfbe4a8261de942528930beabf1380f3f96317872aec24a1c6db"
     },
     "lernapps-content-questions": {
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-content-questions/SKILL.md",
-      "computedHash": "96677622743b48cc10f329d89088f04c0d9764c9827bb83d58f816ea20c75df1"
+      "computedHash": "68f0e2dfda8bf705f567cf19cf52e34607d56fe85f3d896ddcb02973934d17fd"
     },
     "lernapps-content-research": {
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-content-research/SKILL.md",
-      "computedHash": "d4ea4abfe367fbfd31f7755e911d228362033937596a9e53f12507d99ab106de"
+      "computedHash": "87567d4e55fafc2ce1f7436d0f4cac92ebd812ad1a7c03b79a79466c6d4a5491"
     },
     "lernapps-exercise-patterns": {
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-exercise-patterns/SKILL.md",
-      "computedHash": "b025b49a31619ce3b10d04d220e903047f64217803349a0a5909f456ed8164d0"
+      "computedHash": "3a9af717f161ea899abf7a15b41c07b73465a6fdfcaa1a541bfa25b7c7253736"
     },
     "lernapps-github": {
       "source": "lernapps/tooling",
@@ -71,7 +71,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/process/lernapps-learner-check/SKILL.md",
-      "computedHash": "fc4078ece0a4e3d0e04b880725b0ca976de191db66d0f7da712b92009f82380f"
+      "computedHash": "ab16e2f97c50f5d1a12740748c31c744b332bfc9dac3a1e602289e137bdf9b75"
     },
     "lernapps-listing": {
       "source": "lernapps/tooling",
@@ -83,7 +83,7 @@
       "source": "lernapps/tooling",
       "sourceType": "github",
       "skillPath": "skills/content/lernapps-map-assignment/SKILL.md",
-      "computedHash": "af9bd7ad3f4ea7fd1740cf78c92a09cd4450962b913b7e3bd429c226a29783d2"
+      "computedHash": "306186bcb9018248e91d8d4ec088c9038171198ea1b303a80eca239d7e7adf1e"
     },
     "rules-review": {
       "source": "lernapps/tooling",
